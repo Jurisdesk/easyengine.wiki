@@ -1,6 +1,8 @@
 #### **Navigation**
-
-EasyEngine (ee):
+Tutorials Can be found at https://jurisdesk.com/nginx-tuts/ 
+***
+- If I quote anyone from RTcamp - who I give so much credit, I will gladly reference their work.  This project is based off their foundation.  That's how things work - take something that exists, make it better (or at least better to suit your particular environment) and move on.  
+Freedoms (freedoms):
 * [[Installation]]
 * [[Stack Module]]
     - [[Install Packages|Install-Packages]]
@@ -29,27 +31,28 @@ EasyEngine (ee):
 * [[Debug Module]]
 * [[Secure Module]]
 * [[Other commands]]
-* [[Configurartion File|EasyEngine-Config-File]]
-* [[EasyEngine Logs|EasyEngine-Log-Files]]
+* [[Configurartion File|Freedoms-Config-File]]
+* [[Freedoms Logs | Freedoms-Log-Files]]
 
 Tutorials:
 
 * [[SFTP Setup]]
 * [[Remote MySQL]]
 * [[Setup OpenDKIM]]
-* [[HHVM with EE 2.x.x]]
+* [[HHVM with Pagespeed]]
+* [[HHVM with Redis]]
 * [[Prevent MySQL crashing]]
 * [[Change WordPress Cache]]
-* [[Migrate Website With EasyEngine]]
-* [[EasyEngine with Hosting Providers]]
+* [[Migrate Website With Freedoms]]
+* [[Freedoms with Hosting Providers]]
 
 
 Misc:
 
 * [[FAQ]]
-* [[Roadmap|https://github.com/rtCamp/easyengine/milestones]]
-* [Support Forum] (http://community.rtcamp.com/c/easyengine/)
-* [[EasyEngine Update|Update]]
+* [[Roadmap|https://github.com/jurisdesk/freedoms/milestones]]
+* [Support Forum] (http://jurisdesk.com/freedoms/community/)
+* [[Freedoms Update|Update]]
 * [[EasyEngine Admin Tools|Admin Tools]] 
 * [[EasyEngine Beta Testing|Beta-Testing]]
 
@@ -57,11 +60,10 @@ Chat:
 * [EasyEngine Developer Chat] (https://gitter.im/rtCamp/easyengine)
 
 Testing:
-* [Travis-CI] (https://travis-ci.org/rtCamp/easyengine/)
+* [Travis-CI] (https://travis-ci.org/jurisdesk/freedoms/)
 
 Donations:
-* [PayPal] (https://rtcamp.com/donate/?project=easyengine)
-
+* [PayPal] (https://jurisdesk.com/projects/freedoms/stripe/
 
 Recently Modified:
 
